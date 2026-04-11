@@ -23,5 +23,3 @@ Even if a takeover is successful after installation, the OS will implement a mec
 
 3. Conclusion
 The greatest vulnerability arises at the intersection of human desire for “free” services and the “convenience” of infrastructure. The auditor’s focus must always be directed toward this intersection.
-
-Translated with DeepL.com (free version)
